@@ -1,3 +1,10 @@
+<!--
+  Startmining Control — fork of paperclipai/paperclip for internal use.
+  Deployed at https://paperclip.srv761953.hstgr.cloud (DNS migration to control.srv761953.hstgr.cloud planned).
+  Upstream README preserved below to keep merges from paperclipai/paperclip clean.
+  See DEPLOYMENT.md for ops details.
+-->
+
 <p align="center">
   <img src="doc/assets/banner.jpg" alt="Paperclip is the app people use to manage AI agents for work." width="720" />
 </p>
